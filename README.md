@@ -8,9 +8,10 @@ I'm a solo founder & builder 🚀. Obsessed with turning problems into prototype
 
  
 ## Recent Projects (N Shipyard 🚢)
+* ⚛️ **[Physics in Lean](https://github.com/richardsondx/physics-in-lean)** – A program to build the Lean libraries physics needs, with every definition checked by Lean.
 * 🤖 **[WorldLoop](https://worldloop.tech)** – The practice world for physical AI: film the situation, rebuild it 1,000 ways in simulation, and prove pass or fail before the robot ships
 * 🤝 **[handover](https://github.com/richardsondx/handover)** – Turn a rough prompt into a full plan and orchestration, approve once up front, then it runs with full autonomy inside the approved envelope.
-* 🎬 **[headless-motion](https://github.com/richardsondx/headless-motion)** – Motion graphics from JSON scenes: an AI agent writes the scene, the engine renders the video, and a checker scores every frame.
+* 🎬 **[headless-motion](https://github.com/richardsondx/headless-motion)** – Motion graphics in code: Python writes the scene, JSON stays the render contract, the engine renders the video, and a checker scores every frame.
 * 🌐 **[openpresence](https://github.com/richardsondx/OpenPresence)** – Social intelligence for your AI agent: audience strategy, your voice, relationships, and evidence-backed learning through MCP and CLI.
 * 📦 **[canada-post-mcp](https://github.com/richardsondx/canada-post-mcp)** – UNOFFICIAL Canada Post MCP server: parcel tracking, shipping rates, post office finder, and MyMail (local only).
 * 📺 **[drive-to-youtube](https://github.com/richardsondx/drive-to-youtube)** – Upload a video from Google Drive (or a local file) to YouTube from the command line. Resumable upload, metadata, thumbnail, playlist, schedule.
