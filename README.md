@@ -8,6 +8,15 @@ I'm a solo founder & builder 🚀. Obsessed with turning problems into prototype
 
  
 ## Recent Projects (N Shipyard 🚢)
+* 🔭 **[Astronomy in Lean](https://github.com/richardsondx/lean-astronomy)** – Astronomy in Lean: checked definitions for coordinates, magnitudes, orbits, and stars. Part of Science in Lean.
+* 🧪 **[Chemistry in Lean](https://github.com/richardsondx/lean-chemistry)** – Chemistry in Lean: checked definitions for elements, bonds, reactions, and amounts. Part of Science in Lean.
+* 🧬 **[Biology in Lean](https://github.com/richardsondx/lean-biology)** – Biology in Lean: checked definitions for sequences, the genetic code, inheritance, and evolution. Part of Science in Lean.
+* 🌍 **[Earth Science in Lean](https://github.com/richardsondx/lean-earth-science)** – Earth science in Lean: checked definitions for layers, minerals, plates, and water flows. Part of Science in Lean.
+* 🌡️ **[Climate Science in Lean](https://github.com/richardsondx/lean-climate-science)** – Climate science in Lean: checked definitions for energy balance, carbon stocks, and feedbacks. Part of Science in Lean.
+* 🧠 **[Neuroscience in Lean](https://github.com/richardsondx/lean-neuroscience)** – Neuroscience in Lean: checked definitions for neurons, channels, spikes, and circuits. Part of Science in Lean.
+* 🩺 **[Medicine in Lean](https://github.com/richardsondx/lean-medicine)** – Medicine in Lean: checked definitions for doses, tests, risk, and trials. Part of Science in Lean.
+* 🌿 **[Ecology in Lean](https://github.com/richardsondx/lean-ecology)** – Ecology in Lean: checked definitions for populations, food webs, diversity, and extinction risk. Part of Science in Lean.
+* 🔬 **[Materials Science in Lean](https://github.com/richardsondx/lean-materials-science)** – Materials science in Lean: checked definitions for lattices, defects, stress, and failure. Part of Science in Lean.
 * ⚛️ **[Physics in Lean](https://github.com/richardsondx/physics-in-lean)** – A program to build the Lean libraries physics needs, with every definition checked by Lean.
 * 🤝 **[handover](https://github.com/richardsondx/handover)** – Turn a rough prompt into a full plan and orchestration, approve once up front, then it runs with full autonomy inside the approved envelope.
 * 🎬 **[headless-motion](https://github.com/richardsondx/headless-motion)** – Motion graphics in code: Python writes the scene, JSON stays the render contract, the engine renders the video, and a checker scores every frame.
