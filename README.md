@@ -8,15 +8,15 @@ I'm a solo founder & builder 🚀. Obsessed with turning problems into prototype
 
  
 ## Recent Projects (N Shipyard 🚢)
-* 🔭 **[Astronomy in Lean](https://github.com/richardsondx/lean-astronomy)** – Checked definitions for coordinates, magnitudes, orbits, and stars.
-* 🧪 **[Chemistry in Lean](https://github.com/richardsondx/lean-chemistry)** – Checked definitions for elements, bonds, reactions, and amounts.
-* 🧬 **[Biology in Lean](https://github.com/richardsondx/lean-biology)** – Checked definitions for sequences, the genetic code, inheritance, and evolution.
-* 🌍 **[Earth Science in Lean](https://github.com/richardsondx/lean-earth-science)** – Checked definitions for layers, minerals, plates, and water flows.
-* 🌡️ **[Climate Science in Lean](https://github.com/richardsondx/lean-climate-science)** – Checked definitions for energy balance, carbon stocks, and feedbacks.
-* 🧠 **[Neuroscience in Lean](https://github.com/richardsondx/lean-neuroscience)** – Checked definitions for neurons, channels, spikes, and circuits.
-* 🩺 **[Medicine in Lean](https://github.com/richardsondx/lean-medicine)** – Checked definitions for doses, tests, risk, and trials.
-* 🌿 **[Ecology in Lean](https://github.com/richardsondx/lean-ecology)** – Checked definitions for populations, food webs, diversity, and extinction risk.
-* 🔬 **[Materials Science in Lean](https://github.com/richardsondx/lean-materials-science)** – Checked definitions for lattices, defects, stress, and failure.
+* 🔭 **[Astronomy in Lean](https://github.com/richardsondx/lean-astronomy)** – Coordinates, magnitudes, orbits, and stars, with every definition checked by Lean.
+* 🧪 **[Chemistry in Lean](https://github.com/richardsondx/lean-chemistry)** – Elements, bonds, reactions, and amounts, with every definition checked by Lean.
+* 🧬 **[Biology in Lean](https://github.com/richardsondx/lean-biology)** – Sequences, the genetic code, inheritance, and evolution, with every definition checked by Lean.
+* 🌍 **[Earth Science in Lean](https://github.com/richardsondx/lean-earth-science)** – Layers, minerals, plates, and water flows, with every definition checked by Lean.
+* 🌡️ **[Climate Science in Lean](https://github.com/richardsondx/lean-climate-science)** – Energy balance, carbon stocks, and feedbacks, with every definition checked by Lean.
+* 🧠 **[Neuroscience in Lean](https://github.com/richardsondx/lean-neuroscience)** – Neurons, channels, spikes, and circuits, with every definition checked by Lean.
+* 🩺 **[Medicine in Lean](https://github.com/richardsondx/lean-medicine)** – Doses, tests, risk, and trials, with every definition checked by Lean.
+* 🌿 **[Ecology in Lean](https://github.com/richardsondx/lean-ecology)** – Populations, food webs, diversity, and extinction risk, with every definition checked by Lean.
+* 🔬 **[Materials Science in Lean](https://github.com/richardsondx/lean-materials-science)** – Lattices, defects, stress, and failure, with every definition checked by Lean.
 * ⚛️ **[Physics in Lean](https://github.com/richardsondx/physics-in-lean)** – A program to build the Lean libraries physics needs, with every definition checked by Lean.
 * 🛡️ **[steward](https://github.com/richardsondx/steward)** – A repo caretaker: give it a repository under a charter and a renewable lease, and it watches for gaps, audits them, fixes on review branches, and reports weekly.
 * 🤝 **[handover](https://github.com/richardsondx/handover)** – Turn a rough prompt into a full plan and orchestration, approve once up front, then it runs with full autonomy inside the approved envelope.
