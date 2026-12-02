@@ -18,6 +18,7 @@ I'm a solo founder & builder 🚀. Obsessed with turning problems into prototype
 * 🌿 **[Ecology in Lean](https://github.com/richardsondx/lean-ecology)** – Checked definitions for populations, food webs, diversity, and extinction risk. Part of Science in Lean.
 * 🔬 **[Materials Science in Lean](https://github.com/richardsondx/lean-materials-science)** – Checked definitions for lattices, defects, stress, and failure. Part of Science in Lean.
 * ⚛️ **[Physics in Lean](https://github.com/richardsondx/physics-in-lean)** – A program to build the Lean libraries physics needs, with every definition checked by Lean.
+* 🛡️ **[steward](https://github.com/richardsondx/steward)** – A repo caretaker: give it a repository under a charter and a renewable lease, and it watches for gaps, audits them, fixes on review branches, and reports weekly.
 * 🤝 **[handover](https://github.com/richardsondx/handover)** – Turn a rough prompt into a full plan and orchestration, approve once up front, then it runs with full autonomy inside the approved envelope.
 * 🎬 **[headless-motion](https://github.com/richardsondx/headless-motion)** – Motion graphics in code: Python writes the scene, JSON stays the render contract, the engine renders the video, and a checker scores every frame.
 * 🌐 **[openpresence](https://github.com/richardsondx/OpenPresence)** – Social intelligence for your AI agent: audience strategy, your voice, relationships, and evidence-backed learning through MCP and CLI.
