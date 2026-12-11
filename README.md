@@ -9,6 +9,7 @@ I'm a solo founder & builder 🚀. Obsessed with turning problems into prototype
  
 ## Recent Projects (N Shipyard 🚢)
 * 🧊 **[Infinite Cube](https://github.com/richardsondx/infinite-cube)** – An infinite lattice you can rotate, a test bench for the Yang–Mills mass gap.
+* 🔍 **[Semantica](https://github.com/richardsondx/semantica)** – Proof-carrying semantic verification for natural language: checks if Lean code says what the original text says. If not, it shows the exact case where they differ.
 * 🍁 **[Lean Canadian Law](https://github.com/richardsondx/lean-canadian-law)** – Every federal Act and regulation in English and French, plus the Constitution Acts and the Charter, formalised in Lean, with 207,638 cross-references checked by the kernel.
 * 🔭 **[Astronomy in Lean](https://github.com/richardsondx/lean-astronomy)** – Coordinates, magnitudes, orbits, and stars, with every definition checked by Lean.
 * 🧪 **[Chemistry in Lean](https://github.com/richardsondx/lean-chemistry)** – Elements, bonds, reactions, and amounts, with every definition checked by Lean.
